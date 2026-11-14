@@ -1,34 +1,34 @@
 {
-  "trained_at": "2026-11-14T14:05:17.481494+00:00",
-  "n_samples": 3289,
-  "n_positive": 323,
-  "n_negative": 2966,
+  "trained_at": "2026-11-14T22:46:02.790001+00:00",
+  "n_samples": 3306,
+  "n_positive": 326,
+  "n_negative": 2980,
   "n_folds": 5,
   "baseline": {
     "description": "current pipeline behavior: every candidate that passes statistical vetting and novelty cross-match goes to the pixel check",
     "recall": 1.0,
-    "precision": 0.0982
+    "precision": 0.0986
   },
   "models": {
     "logistic_regression": {
-      "precision_mean": 0.20362496976671726,
-      "precision_std": 0.010309597986332016,
-      "recall_mean": 0.634423076923077,
-      "recall_std": 0.051279487115381404,
-      "roc_auc_mean": 0.748627946537411,
-      "roc_auc_std": 0.016219358371244805,
-      "average_precision_mean": 0.24526360901484595,
-      "average_precision_std": 0.021404446342366476
+      "precision_mean": 0.20064006990541183,
+      "precision_std": 0.014207358424085076,
+      "recall_mean": 0.6289510489510489,
+      "recall_std": 0.06477744336992423,
+      "roc_auc_mean": 0.7471537522879805,
+      "roc_auc_std": 0.012809000663632154,
+      "average_precision_mean": 0.24095665627511426,
+      "average_precision_std": 0.01668055488715004
     },
     "hist_gradient_boosting": {
-      "precision_mean": 0.6080738705738706,
-      "precision_std": 0.17232833191462998,
-      "recall_mean": 0.11759615384615385,
-      "recall_std": 0.03154022040123658,
-      "roc_auc_mean": 0.820325875720058,
-      "roc_auc_std": 0.026676605233616865,
-      "average_precision_mean": 0.3724085879550452,
-      "average_precision_std": 0.0643741451772963
+      "precision_mean": 0.5111642479384415,
+      "precision_std": 0.06199064373848558,
+      "recall_mean": 0.12289044289044289,
+      "recall_std": 0.05776417552828234,
+      "roc_auc_mean": 0.8147696375213155,
+      "roc_auc_std": 0.011612936143625003,
+      "average_precision_mean": 0.34967397661872146,
+      "average_precision_std": 0.025239798553728397
     }
   },
   "chosen_model": "hist_gradient_boosting",
@@ -38,132 +38,132 @@
     {
       "target_recall": 0.95,
       "threshold": 0.02,
-      "recall": 0.963,
-      "fraction_screened_out": 0.322
+      "recall": 0.957,
+      "fraction_screened_out": 0.312
     },
     {
       "target_recall": 0.9,
       "threshold": 0.03,
-      "recall": 0.92,
-      "fraction_screened_out": 0.431
+      "recall": 0.926,
+      "fraction_screened_out": 0.419
     },
     {
       "target_recall": 0.8,
-      "threshold": 0.07,
-      "recall": 0.82,
-      "fraction_screened_out": 0.629
+      "threshold": 0.06,
+      "recall": 0.828,
+      "fraction_screened_out": 0.599
     }
   ],
   "models_screening_value": {
     "logistic_regression": [
       {
         "target_recall": 0.95,
-        "threshold": 0.3,
-        "recall": 0.954,
-        "fraction_screened_out": 0.285
+        "threshold": 0.31,
+        "recall": 0.951,
+        "fraction_screened_out": 0.306
       },
       {
         "target_recall": 0.9,
         "threshold": 0.35,
-        "recall": 0.91,
+        "recall": 0.914,
         "fraction_screened_out": 0.391
       },
       {
         "target_recall": 0.8,
-        "threshold": 0.41,
-        "recall": 0.808,
-        "fraction_screened_out": 0.529
+        "threshold": 0.4,
+        "recall": 0.825,
+        "fraction_screened_out": 0.513
       }
     ],
     "hist_gradient_boosting": [
       {
         "target_recall": 0.95,
         "threshold": 0.02,
-        "recall": 0.963,
-        "fraction_screened_out": 0.322
+        "recall": 0.957,
+        "fraction_screened_out": 0.312
       },
       {
         "target_recall": 0.9,
         "threshold": 0.03,
-        "recall": 0.92,
-        "fraction_screened_out": 0.431
+        "recall": 0.926,
+        "fraction_screened_out": 0.419
       },
       {
         "target_recall": 0.8,
-        "threshold": 0.07,
-        "recall": 0.82,
-        "fraction_screened_out": 0.629
+        "threshold": 0.06,
+        "recall": 0.828,
+        "fraction_screened_out": 0.599
       }
     ]
   },
   "feature_importance": [
     {
       "feature": "Tmag",
-      "importance_mean": 0.1118
+      "importance_mean": 0.1047
     },
     {
       "feature": "robust_sigma",
-      "importance_mean": 0.0429
+      "importance_mean": 0.0439
     },
     {
       "feature": "bls_duration",
-      "importance_mean": 0.0401
+      "importance_mean": 0.0436
     },
     {
       "feature": "depth_ratio",
-      "importance_mean": 0.0386
-    },
-    {
-      "feature": "n_points",
-      "importance_mean": 0.015
-    },
-    {
-      "feature": "depth_odd",
-      "importance_mean": 0.0139
-    },
-    {
-      "feature": "secondary_sigma",
-      "importance_mean": 0.0132
+      "importance_mean": 0.035
     },
     {
       "feature": "author_used",
-      "importance_mean": 0.0121
+      "importance_mean": 0.0152
     },
     {
-      "feature": "bls_period",
-      "importance_mean": 0.0118
+      "feature": "n_points",
+      "importance_mean": 0.0138
     },
     {
-      "feature": "bls_depth",
-      "importance_mean": 0.0093
+      "feature": "depth_odd",
+      "importance_mean": 0.013
+    },
+    {
+      "feature": "secondary_sigma",
+      "importance_mean": 0.0119
     },
     {
       "feature": "odd_even_z",
-      "importance_mean": 0.0092
+      "importance_mean": 0.0112
+    },
+    {
+      "feature": "bls_period",
+      "importance_mean": 0.011
+    },
+    {
+      "feature": "bls_depth",
+      "importance_mean": 0.0097
+    },
+    {
+      "feature": "depth_even",
+      "importance_mean": 0.0083
     },
     {
       "feature": "bls_snr",
-      "importance_mean": 0.0087
-    },
-    {
-      "feature": "robust_depth",
-      "importance_mean": 0.0075
-    },
-    {
-      "feature": "secondary_phase",
       "importance_mean": 0.0073
     },
     {
       "feature": "n_eclipses_observed",
-      "importance_mean": 0.007
+      "importance_mean": 0.0073
     },
     {
-      "feature": "depth_even",
-      "importance_mean": 0.0067
+      "feature": "robust_depth",
+      "importance_mean": 0.0068
+    },
+    {
+      "feature": "secondary_phase",
+      "importance_mean": 0.0063
     },
     {
       "feature": "n_sectors",
-      "importance_mean": 0.0012
+      "importance_mean": 0.001
     },
     {
       "feature": "secondary_detected",

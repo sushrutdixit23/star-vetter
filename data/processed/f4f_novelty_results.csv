@@ -3469,3 +3469,25 @@ TIC,bls_period,bls_depth,bls_snr,n_eclipses_observed,gap_edge_suspect,verdict,ex
 457779201,4.072162994622773,0.0097499241914536,33.995548833722054,6.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
 59280000,1.6564495870069753,0.0189121833795506,526.2986056773437,31.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
 972175841,2.6487053522817354,0.008826034089832,105.86320082639384,10.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+178476174,2.045159911781969,0.0330197815727071,104.5551710445251,11.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+230006102,11.52422978027328,0.0043721552430754,30.247438892741844,13.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+237761288,2.0821255730725547,0.0317776968911105,80.71296502917173,10.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+242982839,0.7614768556613548,0.2192465398065191,930.0769708942574,159.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+290797200,5.986675669548971,0.1625960372162924,1311.0802858996904,9.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 5333595189694047104,ROT,,False,True,,,,False,,True,SOLAR_LIKE,0.47035128,False,,,False,,,,,,no_catalog_period
+295586220,2.290214890507308,0.0038638987789415,38.30406573516123,21.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 5313345724563231872,ROT,,False,True,,,,False,,True,SOLAR_LIKE,0.43655133,False,,,False,,,,,,no_catalog_period
+333941012,0.8298142108118317,0.0026723240365951,348.5802368961213,26.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+336722351,2.8665899922311224,0.0648569514417709,90.9502700056376,17.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+373387904,3.725930307824594,0.0943421581382286,1045.0433952285302,73.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+377893875,9.652680890844856,0.2620912150385626,193.6146590022837,14.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+378858760,4.5557911087906335,0.1073205477834085,678.2003221546829,46.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+390841780,1.2794318767361716,0.0045411923984299,53.4091275016429,39.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+405567248,2.468554757632213,0.0206276059213312,116.62036044665555,11.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 6056672175457875200,RS,,False,True,,,,False,,True,RS,0.37224388,False,,,False,,,,,,no_catalog_period
+42743221,6.252418779929342,0.0107448737362545,205.79931288849247,4.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 5876957961951716224,L,,False,True,,,,False,,True,LPV,0.53587204,False,,,False,,,,,,no_catalog_period
+441680313,0.9773128838664902,0.0106090828920748,25.65251420884793,26.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+447515685,1.5130220417698463,0.0041497929027394,110.25421969164071,18.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+450487469,1.0276204452291762,0.0960869536945999,1613.9128769589486,23.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+469429280,1.275376795416943,0.0001146319550724,12.750636754713351,138.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+64838860,0.7068784654455182,0.0099406049875048,64.94060572674061,32.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+86449492,2.008232454628613,0.0998169715362808,383.87414836343737,109.0,False,KNOWN_OTHER_TYPE,False,True,ASASSN-V J195422.94+324058.3,ROT,22.226,True,True,J195422.98+324057.4,ROT,22.226,False,,False,,,False,,,False,,,,,vsx,disagrees(ratio=0.0904)
+96585954,0.8202405303318528,0.0085801609131746,76.75697009415427,37.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+971520736,4.05569362327645,0.0716817601029303,57.439012537895714,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period

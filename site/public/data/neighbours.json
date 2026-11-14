@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-14T14:08:41Z",
+ "generated_at": "2026-11-14T22:48:31Z",
  "method": {
   "psf_sigma_arcsec": 16.8,
   "aperture_radius_arcsec": 31.5,
@@ -13,21 +13,21 @@
   "assumptions": "Gaussian PSF and circular aperture are approximate; the centroid floor is an assumption, so results are shown for several floors.",
   "not_covered": "sources not in the TIC; neighbours beyond 63 arcsec; the target's own companions"
  },
- "stars_assessed": 323,
+ "stars_assessed": 326,
  "summary_by_floor": {
   "3": {
-   "NO_VIABLE_NEIGHBOUR": 269,
+   "NO_VIABLE_NEIGHBOUR": 272,
    "VIABLE_NEIGHBOUR_AT_OFFSET": 30,
    "UNSEPARABLE_NEIGHBOUR": 24
   },
   "6": {
-   "NO_VIABLE_NEIGHBOUR": 247,
+   "NO_VIABLE_NEIGHBOUR": 250,
    "VIABLE_NEIGHBOUR_AT_OFFSET": 31,
    "UNSEPARABLE_NEIGHBOUR": 45
   },
   "10": {
-   "NO_VIABLE_NEIGHBOUR": 217,
-   "VIABLE_NEIGHBOUR_AT_OFFSET": 36,
+   "NO_VIABLE_NEIGHBOUR": 219,
+   "VIABLE_NEIGHBOUR_AT_OFFSET": 37,
    "UNSEPARABLE_NEIGHBOUR": 70
   }
  },
@@ -2784,6 +2784,38 @@
     },
     "10": {
      "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
+  "178476174": {
+   "offset_arcsec": 1.1307300783624106,
+   "diff_snr": 23.62947921428563,
+   "depth": 0.0330197815727071,
+   "n_neighbours": 15,
+   "by_floor": {
+    "3": {
+     "bright_enough": 4,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 4,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 4,
      "viable": 0,
      "closest_viable": null,
      "unseparable": 0,
@@ -7501,6 +7533,43 @@
     "required_depth": 0.828661172805535
    }
   },
+  "336722351": {
+   "offset_arcsec": 3.974889611278972,
+   "diff_snr": 26.78537650592943,
+   "depth": 0.0648569514417709,
+   "n_neighbours": 250,
+   "by_floor": {
+    "3": {
+     "bright_enough": 9,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 9,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 9,
+     "viable": 2,
+     "closest_viable": {
+      "tic": 336722360,
+      "sep_arcsec": 13.325754261038504,
+      "delta_tmag": -0.5097000000000005,
+      "required_depth": 0.055226520159832634
+     },
+     "unseparable": 0,
+     "status": "VIABLE_NEIGHBOUR_AT_OFFSET"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
   "340551910": {
    "offset_arcsec": 3.1911088746343177,
    "diff_snr": 36.20458184134643,
@@ -8660,6 +8729,38 @@
    "diff_snr": 31.47759849236653,
    "depth": 0.0262062863846356,
    "n_neighbours": 44,
+   "by_floor": {
+    "3": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
+  "373387904": {
+   "offset_arcsec": 2.3511262974827853,
+   "diff_snr": 149.43726229958267,
+   "depth": 0.0943421581382286,
+   "n_neighbours": 31,
    "by_floor": {
     "3": {
      "bright_enough": 1,

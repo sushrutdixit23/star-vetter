@@ -196,6 +196,7 @@ tic,tier,verdict,matched_catalogs,known_other_period,nearby_catalogs,failed_cata
 326225355,PERIOD ALIAS,NO_MATCH,,,,,"crts,wise,atlas,asas",ztf
 330901906,THIN MARGIN,NO_MATCH,,,,,"ztf,crts,wise,atlas",asas
 333145823,CLEAN,NO_MATCH,,,,,"ztf,crts,wise,atlas,asas",
+333952894,THIN MARGIN,NO_MATCH,,,,,"crts,wise,atlas,asas",ztf
 334215307,CLEAN,NO_MATCH,,,,,"crts,wise,atlas,asas",ztf
 334414710,PERIOD ALIAS,NO_MATCH,,,,,"ztf,crts,wise,atlas,asas",
 334422203,PERIOD ALIAS,NO_MATCH,,,,,"crts,wise,atlas,asas",ztf
@@ -242,6 +243,7 @@ tic,tier,verdict,matched_catalogs,known_other_period,nearby_catalogs,failed_cata
 378434189,CLEAN,KNOWN_VARIABLE_PERIOD_DIFFERS,,atlas,,,"ztf,crts,wise,asas",
 378816777,PERIOD ALIAS,NO_MATCH,,,,,"ztf,crts,wise,atlas",asas
 378839425,CLEAN,NO_MATCH,,,,,"crts,wise,atlas,asas",ztf
+378858431,PERIOD ALIAS,NO_MATCH,,,,,"ztf,wise,atlas","crts,asas"
 380943251,CLEAN,KNOWN_VARIABLE_PERIOD_DIFFERS,,atlas,,,"ztf,crts,wise,asas",
 388939913,PERIOD ALIAS,NO_MATCH,,,,,"ztf,crts,wise,atlas,asas",
 389107837,PERIOD ALIAS,KNOWN_VARIABLE_PERIOD_DIFFERS,,atlas,,,"ztf,crts,wise",asas
