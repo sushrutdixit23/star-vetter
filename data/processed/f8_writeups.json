@@ -99,6 +99,11 @@
     "model": "claude-haiku-4-5-20251001",
     "writeup": "TIC 165535747 is a candidate eclipsing binary star with an orbital period of 1.2497 days. Automated analysis of TESS photometry detected a primary eclipse causing 3.50% dimming, with a signal-to-noise ratio of 150.6 in the transit-search algorithm. No secondary eclipse was detected. Pixel-level difference imaging confirmed the signal at the target location with a peak signal-to-noise of 18.4, though the centroid offset of 0.5 arcsec warrants attention in future observations. The candidate does not appear in six major variable-star catalogs, making it a novel object for follow-up study. The automated machine-learning screening assigned it a score of 0.31, reflecting moderate confidence in its reality as a stellar system."
   },
+  "172409724": {
+    "generated_at": "2026-11-15T06:53:54.247226+00:00",
+    "model": "claude-haiku-4-5-20251001",
+    "writeup": "TIC 172409724 is a candidate eclipsing binary star with an orbital period of 2.73 days, identified through automated analysis of TESS photometry. The primary eclipse produces a 21.34% dimming, while no secondary eclipse was detected. Pixel-level image analysis confirms the signal originates from the target location, with a centroid offset of 2.8 arcseconds and a peak signal-to-noise ratio of 95.8. The detection itself is highly significant, with a BLS signal-to-noise of 385.6. However, an important open question remains: the eclipse depths alternate significantly between odd and even cycles, suggesting the true orbital period may be twice the initially measured value. This candidate does not appear in six major variable-star catalogs, making it a previously unlisted system worthy of further study."
+  },
   "176348607": {
     "generated_at": "2026-09-27T22:09:46.314347+00:00",
     "model": "claude-haiku-4-5-20251001",
@@ -399,6 +404,11 @@
     "model": "claude-haiku-4-5-20251001",
     "writeup": "TIC 238618726 is a candidate eclipsing binary star with an orbital period of 3.1667 days. The primary eclipse causes the star to dim by 11.82 percent, detected with a signal-to-noise ratio of 374.2 in automated TESS photometry. Pixel-level image analysis confirms the signal at the target location, with a peak signal-to-noise of 45.1 and a centroid offset of 1.9 arcseconds. No secondary eclipse was detected in the available data. The candidate does not appear in six major variable-star catalogs, suggesting it may be a previously unknown system. The automated screening model assigned it a score of 0.40 on its likelihood scale. All data quality checks passed without flags, though this result relies solely on automated analysis from TESS observations."
   },
+  "239541890": {
+    "generated_at": "2026-11-15T06:53:58.466702+00:00",
+    "model": "claude-haiku-4-5-20251001",
+    "writeup": "TIC 239541890 is a candidate eclipsing binary star with an orbital period of 20.749688 days, detected through automated analysis of TESS photometry data. The primary eclipse produces a dimming of 2.22 percent, while no secondary eclipse was detected. The signal reaches a detection significance of 43.1 in the BLS periodogram, with pixel-level difference imaging confirming a peak signal-to-noise of 11.3, though the centroid offset of 7.9 arcsec from the target warrants continued attention. The system does not appear in six checked variable-star catalogs. However, a notable data quality flag indicates that alternating eclipses differ significantly in depth, suggesting the initially measured period may have been half the true orbital period, which automated systems have now corrected."
+  },
   "239661046": {
     "generated_at": "2026-09-27T23:56:43.765176+00:00",
     "model": "claude-haiku-4-5-20251001",
@@ -603,6 +613,11 @@
     "generated_at": "2026-09-27T10:30:25.109185+00:00",
     "model": "claude-haiku-4-5-20251001",
     "writeup": "Astronomers have identified a new eclipsing binary star system called TIC 295373509, which had never been cataloged before. The system completes one full orbit every 5.4 days, and observers detect a primary eclipse where the star dims by 8.03 percent as one object passes in front of the other. The secondary eclipse, where the companion would cross in front, has not been detected. The discovery was validated through multiple independent methods: a strong detection signal of 246.8 in the initial analysis, plus pixel-level imaging that confirmed the eclipse signature with high confidence. The candidate passed all data quality checks, making it a robust addition to our catalog of known binary star systems."
+  },
+  "295591439": {
+    "generated_at": "2026-11-15T06:53:56.453018+00:00",
+    "model": "claude-haiku-4-5-20251001",
+    "writeup": "TIC 295591439 is a candidate eclipsing binary star with an orbital period of 1.1373 days. Automated analysis of TESS photometry detected a primary eclipse causing 1.37% dimming and a secondary eclipse at 5.1 sigma significance, yielding a strong detection signal-to-noise of 62.8. Pixel-level image analysis confirmed a signal peak with signal-to-noise of 9.2, though the centroid offset of 4.9 arcsec raised a question: TESS's resolution places the dimming centroid only 0.090 pixels closer to the target than to a nearby bright star, falling within the instrument's stated systematic uncertainty of 0.10 to 0.3 pixels. This marginal separation means we cannot confidently rule out that the detected signal originates from the neighboring star instead. The candidate does not appear in six major variable-star catalogs checked."
   },
   "300146496": {
     "generated_at": "2026-10-14T17:55:47.229260+00:00",
@@ -833,6 +848,11 @@
     "generated_at": "2026-09-27T14:23:42.389531+00:00",
     "model": "template-only (manual correction, see patch_bad_writeups.py)",
     "writeup": "TIC 348884775 shows a 17.557% dip in TESS photometry, repeating every 6.7316 days (BLS signal-to-noise 111.3). A secondary dip was also detected, at 73.5 sigma and phase 0.44. This is an automated result from TESS photometry and pixel-level image analysis only - no other observations have been made of this target."
+  },
+  "349074066": {
+    "generated_at": "2026-11-15T06:53:52.284625+00:00",
+    "model": "claude-haiku-4-5-20251001",
+    "writeup": "TIC 349074066 is a candidate eclipsing binary star with an orbital period of 0.8500 days. TESS photometry reveals a primary eclipse causing 1.31% dimming, detected with high significance in the automated search (BLS signal-to-noise of 446.3). Pixel-level analysis confirms the signal, though the centroid offset of 4.6 arcsec from the target warrants consideration in interpretation. No secondary eclipse was detected. The candidate does not appear in six major variable-star catalogs, making it a potentially novel object. The automated pipeline's machine-learning classifier assigned it a score of 0.86, indicating high confidence in this being a real target. All data quality checks passed without flags, supporting the reliability of this candidate for further investigation."
   },
   "349109562": {
     "generated_at": "2026-10-26T13:14:29.624485+00:00",
@@ -1318,6 +1338,11 @@
     "generated_at": "2026-10-23T11:55:19.868717+00:00",
     "model": "claude-haiku-4-5-20251001",
     "writeup": "TESS photometry has identified TIC 458507124 as a candidate eclipsing binary star with an orbital period of 2.6947 days. The primary eclipse produces a dimming of 2.66%, detected with a signal-to-noise ratio of 47.8 using box least squares analysis. Pixel-level analysis confirms the signal at the target location, though with a centroid offset of 3.6 arcseconds and a peak signal-to-noise of 15.4 in difference imaging. No secondary eclipse was detected in the light curve. The candidate does not appear in six major variable-star catalogs, making it a previously unknown object. The automated pipeline's machine-learning classifier assigns it a score of 0.32, indicating moderate confidence that this represents a real eclipsing binary rather than a false positive."
+  },
+  "458624428": {
+    "generated_at": "2026-11-15T06:53:50.198709+00:00",
+    "model": "claude-haiku-4-5-20251001",
+    "writeup": "TIC 458624428 is a candidate eclipsing binary star with an orbital period of 10.016136 days, detected through automated analysis of TESS photometry. The primary eclipse produces a dimming of 35.65 percent, while no secondary eclipse was detected. The signal shows high statistical significance with a BLS detection strength of 1426.0 and pixel-level confirmation yielding a peak signal-to-noise ratio of 109.8, though the centroid offset of 1.4 arcsec from the target warrants consideration. The candidate does not appear in six major variable-star catalogs. However, analysis reveals that alternating eclipses differ significantly in depth, suggesting the true orbital period is double the initial measurement. While pixel-level confirmation and eclipse timing remain reliable, this depth variation represents an open question about the system's nature that future observations could help clarify."
   },
   "459533211": {
     "generated_at": "2026-09-27T22:09:39.457330+00:00",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T22:48:30Z",
+  "generated_at": "2026-11-15T06:54:22Z",
   "method": {
     "relation": "1/P_TESS = |1/(f*P_ATLAS) + s*j/0.99727|",
     "multipliers": [
@@ -37,9 +37,9 @@
     "with_sidereal": 6
   },
   "chance": {
-    "pair_rate": 0.08157790927021696,
-    "expected_explained": 3.1815384615384614,
-    "p_value_at_least_observed": 0.012178223663992781
+    "pair_rate": 0.08158508158508158,
+    "expected_explained": 3.1818181818181817,
+    "p_value_at_least_observed": 0.012184293726197996
   },
   "already_matching_ratio_1_half_2": 9,
   "stars": [

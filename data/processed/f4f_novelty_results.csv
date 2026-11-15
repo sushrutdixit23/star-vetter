@@ -3491,3 +3491,23 @@ TIC,bls_period,bls_depth,bls_snr,n_eclipses_observed,gap_edge_suspect,verdict,ex
 86449492,2.008232454628613,0.0998169715362808,383.87414836343737,109.0,False,KNOWN_OTHER_TYPE,False,True,ASASSN-V J195422.94+324058.3,ROT,22.226,True,True,J195422.98+324057.4,ROT,22.226,False,,False,,,False,,,False,,,,,vsx,disagrees(ratio=0.0904)
 96585954,0.8202405303318528,0.0085801609131746,76.75697009415427,37.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
 971520736,4.05569362327645,0.0716817601029303,57.439012537895714,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+151361731,0.9468998687006752,0.0135870823866699,45.84876506908559,22.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+172409724,1.3658677191953323,0.2134421603815177,385.6236260995517,23.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+178159664,0.7369413934994471,0.0151447499930604,58.79149206037312,30.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+231892803,1.832235503152062,0.0172701532431179,104.89555137674772,13.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+237761305,2.0805618323151047,0.0280776731516598,114.45828860799058,10.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+239541890,10.374843961736426,0.0221697643571669,43.11126446968322,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+250905371,2.195957490221671,0.0032706850212616,58.915096187613145,8.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 4275607649318543360,DSCT|GDOR|SXPHE,,False,True,,,,False,,True,DSCT|GDOR|SXPHE,0.22929631,False,,,False,,,,,,no_catalog_period
+263981693,0.9298438169081484,0.0001686534331501,11.49525495819264,27.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+295591439,1.137312350985916,0.0137216354013149,62.80728392782169,15.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+317996781,3.904273020948029,0.0593166271178342,48.88581839932526,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+344235446,1.3228477006351766,0.028664735123308,50.37281876263923,17.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+349074066,0.8500247085157344,0.0130718540894385,446.34759687609113,56.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+405567262,2.469054441688422,0.0223928543575046,100.41782440971228,11.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+450487404,1.0276204473732808,0.066510710109885,642.6210346504532,23.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+458624428,5.008068076474313,0.3565045012377981,1425.979965509065,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+459978828,36.24570783706849,0.1662416633065335,213.5648895722493,20.0,False,KNOWN_OTHER_TYPE,False,True,Gaia DR3 1632403686370345472,ROT,,False,True,,,,False,,True,SOLAR_LIKE,0.46917868,False,,,False,,,,,,no_catalog_period
+59623813,6.470898292405357,0.1365364726329963,260.24742249824305,3.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+86449452,2.008232454628613,0.0083307766010512,91.80900927521444,108.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+96585296,9.843591600771765,0.0041639247970302,32.261305398042964,3.0,True,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+98209542,0.7418671200552577,0.1178354839166784,322.2903987949757,30.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period

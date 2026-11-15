@@ -1,8 +1,8 @@
 {
   "last_run": {
-    "iso": "2026-11-14T22:19:09+00:00",
-    "display": "14 Nov 2026, 22:19 (UTC+00:00)",
-    "log_file": "orchestrator_20261114_221909.log"
+    "iso": "2026-11-15T06:19:28+00:00",
+    "display": "15 Nov 2026, 06:19 (UTC+00:00)",
+    "log_file": "orchestrator_20261115_061928.log"
   },
   "runs_logged": 1,
   "dossiers_available": [
@@ -328,7 +328,10 @@
     308802946,
     469802417,
     333952894,
-    378858431
+    378858431,
+    373387904,
+    178476174,
+    336722351
   ],
   "combined_dossier": "/dossiers/star_vetter_dossiers.pdf"
 }

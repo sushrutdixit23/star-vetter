@@ -2,33 +2,33 @@
   "funnel": [
     {
       "label": "Targets sampled and fetch attempted",
-      "count": 22569
+      "count": 22719
     },
     {
       "label": "Usable light curve obtained",
-      "count": 14516
+      "count": 14604
     },
     {
       "label": "Passed statistical vetting gates",
-      "count": 3492
+      "count": 3512
     },
     {
       "label": "Flagged novel (no catalog match)",
-      "count": 3068
+      "count": 3086
     },
     {
       "label": "Survived contamination check, pixel-checked",
-      "count": 3306
+      "count": 3324
     },
     {
       "label": "Confirmed on-target",
-      "count": 326
+      "count": 331
     }
   ],
   "catalog_progress": {
     "total_catalog": 872720,
-    "sampled_to_date": 22569,
-    "fraction": 0.025860528004400037
+    "sampled_to_date": 22719,
+    "fraction": 0.02603240443670364
   },
   "catalogs": [
     "VSX",

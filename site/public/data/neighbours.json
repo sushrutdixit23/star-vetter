@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-14T22:48:31Z",
+ "generated_at": "2026-11-15T06:54:24Z",
  "method": {
   "psf_sigma_arcsec": 16.8,
   "aperture_radius_arcsec": 31.5,
@@ -13,22 +13,22 @@
   "assumptions": "Gaussian PSF and circular aperture are approximate; the centroid floor is an assumption, so results are shown for several floors.",
   "not_covered": "sources not in the TIC; neighbours beyond 63 arcsec; the target's own companions"
  },
- "stars_assessed": 326,
+ "stars_assessed": 331,
  "summary_by_floor": {
   "3": {
-   "NO_VIABLE_NEIGHBOUR": 272,
+   "NO_VIABLE_NEIGHBOUR": 276,
    "VIABLE_NEIGHBOUR_AT_OFFSET": 30,
-   "UNSEPARABLE_NEIGHBOUR": 24
+   "UNSEPARABLE_NEIGHBOUR": 25
   },
   "6": {
-   "NO_VIABLE_NEIGHBOUR": 250,
+   "NO_VIABLE_NEIGHBOUR": 254,
    "VIABLE_NEIGHBOUR_AT_OFFSET": 31,
-   "UNSEPARABLE_NEIGHBOUR": 45
+   "UNSEPARABLE_NEIGHBOUR": 46
   },
   "10": {
-   "NO_VIABLE_NEIGHBOUR": 219,
-   "VIABLE_NEIGHBOUR_AT_OFFSET": 37,
-   "UNSEPARABLE_NEIGHBOUR": 70
+   "NO_VIABLE_NEIGHBOUR": 222,
+   "VIABLE_NEIGHBOUR_AT_OFFSET": 38,
+   "UNSEPARABLE_NEIGHBOUR": 71
   }
  },
  "statuses": {
@@ -1376,7 +1376,7 @@
       "tic": 78202970,
       "sep_arcsec": 4.540536619324716,
       "delta_tmag": 0.6524000000000001,
-      "required_depth": 0.4876631722924839
+      "required_depth": 0.48766317229248396
      },
      "unseparable": 0,
      "status": "VIABLE_NEIGHBOUR_AT_OFFSET"
@@ -1388,7 +1388,7 @@
       "tic": 78202970,
       "sep_arcsec": 4.540536619324716,
       "delta_tmag": 0.6524000000000001,
-      "required_depth": 0.4876631722924839
+      "required_depth": 0.48766317229248396
      },
      "unseparable": 1,
      "status": "UNSEPARABLE_NEIGHBOUR"
@@ -1400,7 +1400,7 @@
       "tic": 78202970,
       "sep_arcsec": 4.540536619324716,
       "delta_tmag": 0.6524000000000001,
-      "required_depth": 0.4876631722924839
+      "required_depth": 0.48766317229248396
      },
      "unseparable": 2,
      "status": "UNSEPARABLE_NEIGHBOUR"
@@ -1412,7 +1412,7 @@
     "tic": 78202970,
     "sep_arcsec": 4.540536619324716,
     "delta_tmag": 0.6524000000000001,
-    "required_depth": 0.4876631722924839
+    "required_depth": 0.48766317229248396
    }
   },
   "78955414": {
@@ -2636,6 +2636,38 @@
     "required_depth": 0.05401158256178473
    }
   },
+  "172409724": {
+   "offset_arcsec": 2.8232833232264083,
+   "diff_snr": 95.75322371183783,
+   "depth": 0.2134421603815177,
+   "n_neighbours": 29,
+   "by_floor": {
+    "3": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 1,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
   "176348607": {
    "offset_arcsec": 1.2549612702601085,
    "diff_snr": 75.97656057761421,
@@ -3302,7 +3334,7 @@
       "tic": 201868134,
       "sep_arcsec": 9.739786375333187,
       "delta_tmag": 1.9512,
-      "required_depth": 0.4564469842961231
+      "required_depth": 0.45644698429612324
      },
      "unseparable": 1,
      "status": "UNSEPARABLE_NEIGHBOUR"
@@ -4839,6 +4871,38 @@
    "viable": 0,
    "closest_viable": null
   },
+  "239541890": {
+   "offset_arcsec": 7.852592272621212,
+   "diff_snr": 11.294143901366567,
+   "depth": 0.0221697643571669,
+   "n_neighbours": 9,
+   "by_floor": {
+    "3": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
   "239661046": {
    "offset_arcsec": 1.3756792998070837,
    "diff_snr": 63.01694635145385,
@@ -6258,6 +6322,58 @@
    "status": "NO_VIABLE_NEIGHBOUR",
    "viable": 0,
    "closest_viable": null
+  },
+  "295591439": {
+   "offset_arcsec": 4.8652824586163295,
+   "diff_snr": 9.157156284454974,
+   "depth": 0.0137216354013149,
+   "n_neighbours": 30,
+   "by_floor": {
+    "3": {
+     "bright_enough": 7,
+     "viable": 1,
+     "closest_viable": {
+      "tic": 1688571284,
+      "sep_arcsec": 3.301271136053006,
+      "delta_tmag": 2.530800000000001,
+      "required_depth": 0.17178878174606718
+     },
+     "unseparable": 1,
+     "status": "UNSEPARABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 7,
+     "viable": 1,
+     "closest_viable": {
+      "tic": 1688571284,
+      "sep_arcsec": 3.301271136053006,
+      "delta_tmag": 2.530800000000001,
+      "required_depth": 0.17178878174606718
+     },
+     "unseparable": 1,
+     "status": "UNSEPARABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 7,
+     "viable": 2,
+     "closest_viable": {
+      "tic": 1688571284,
+      "sep_arcsec": 3.301271136053006,
+      "delta_tmag": 2.530800000000001,
+      "required_depth": 0.17178878174606718
+     },
+     "unseparable": 1,
+     "status": "UNSEPARABLE_NEIGHBOUR"
+    }
+   },
+   "status": "UNSEPARABLE_NEIGHBOUR",
+   "viable": 1,
+   "closest_viable": {
+    "tic": 1688571284,
+    "sep_arcsec": 3.301271136053006,
+    "delta_tmag": 2.530800000000001,
+    "required_depth": 0.17178878174606718
+   }
   },
   "300146496": {
    "offset_arcsec": 1.2930242338029647,
@@ -8066,6 +8182,43 @@
    "viable": 0,
    "closest_viable": null
   },
+  "349074066": {
+   "offset_arcsec": 4.647724890680089,
+   "diff_snr": 31.186804666637475,
+   "depth": 0.0130718540894385,
+   "n_neighbours": 17,
+   "by_floor": {
+    "3": {
+     "bright_enough": 2,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 2,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 2,
+     "viable": 2,
+     "closest_viable": {
+      "tic": 349074065,
+      "sep_arcsec": 12.83151497917077,
+      "delta_tmag": 1.7071000000000005,
+      "required_depth": 0.08498685708332859
+     },
+     "unseparable": 0,
+     "status": "VIABLE_NEIGHBOUR_AT_OFFSET"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
+  },
   "349109562": {
    "offset_arcsec": 1.167595286018604,
    "diff_snr": 25.475021714852343,
@@ -8281,7 +8434,7 @@
       "tic": 1100920305,
       "sep_arcsec": 0.942328292818009,
       "delta_tmag": 2.4924999999999997,
-      "required_depth": 0.8379952092936629
+      "required_depth": 0.837995209293663
      },
      "unseparable": 1,
      "status": "UNSEPARABLE_NEIGHBOUR"
@@ -8293,7 +8446,7 @@
       "tic": 1100920305,
       "sep_arcsec": 0.942328292818009,
       "delta_tmag": 2.4924999999999997,
-      "required_depth": 0.8379952092936629
+      "required_depth": 0.837995209293663
      },
      "unseparable": 1,
      "status": "UNSEPARABLE_NEIGHBOUR"
@@ -8305,7 +8458,7 @@
     "tic": 1100920305,
     "sep_arcsec": 0.942328292818009,
     "delta_tmag": 2.4924999999999997,
-    "required_depth": 0.8379952092936629
+    "required_depth": 0.837995209293663
    }
   },
   "355734894": {
@@ -11107,6 +11260,38 @@
     "delta_tmag": 2.0541,
     "required_depth": 0.21686583432359427
    }
+  },
+  "458624428": {
+   "offset_arcsec": 1.3751384989525384,
+   "diff_snr": 109.81873653929304,
+   "depth": 0.3565045012377981,
+   "n_neighbours": 6,
+   "by_floor": {
+    "3": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "6": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    },
+    "10": {
+     "bright_enough": 0,
+     "viable": 0,
+     "closest_viable": null,
+     "unseparable": 0,
+     "status": "NO_VIABLE_NEIGHBOUR"
+    }
+   },
+   "status": "NO_VIABLE_NEIGHBOUR",
+   "viable": 0,
+   "closest_viable": null
   },
   "459533211": {
    "offset_arcsec": 1.1554155337194083,

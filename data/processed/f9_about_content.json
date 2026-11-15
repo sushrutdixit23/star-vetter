@@ -1,36 +1,36 @@
 {
   "faqs": [
     {
-      "answer": "An eclipsing binary is a pair of stars orbiting each other in such a way that, as seen from Earth, one star periodically passes in front of the other. When this happens, the combined light we receive dips noticeably. By studying these dips in a light curve, astronomers can measure the stars' orbital period and how much light each eclipse blocks.",
-      "question": "What is an eclipsing binary star?"
+      "answer": "An eclipsing binary is a pair of stars orbiting each other where the orbital plane aligns with our view from Earth. As they orbit, each star periodically passes in front of the other, blocking part of its light. This creates a characteristic dip in brightness that repeats at regular intervals. By measuring these dips in a light curve - a plot of brightness over time - astronomers can detect binaries and measure basic orbital properties like period and relative eclipse depths.",
+      "question": "What is an eclipsing binary?"
     },
     {
-      "answer": "'Candidate' refers to any signal in the light curve that shows the statistical hallmarks of an eclipsing binary. 'Confirmed' on Star Vetter means the candidate has passed the automated pixel-level check, which verifies that the signal originates from the target star itself and not from contamination by nearby stars or instrumental effects. Confirmation here does not mean the object has been scientifically verified through independent follow-up or published in peer-reviewed work.",
-      "question": "What does 'candidate' vs. 'confirmed' mean on this site?"
+      "answer": "A candidate is a star that shows statistical signs of being an eclipsing binary in its TESS light curve. 'Confirmed' on this site has a specific meaning: it refers only to candidates that have passed the automated pixel-level check, which verifies that the brightness dips originate from the target star itself and not from a nearby unrelated star whose light was blended in. Confirmation here means the signal is on-target - not that the star has been scientifically verified in other ways or by other means.",
+      "question": "What does 'candidate' mean, and how is it different from 'confirmed'?"
     },
     {
-      "answer": "Star Vetter uses a machine-learning model (histogram gradient boosting) trained on thousands of manually labeled examples to rate candidate quality. It performs better than the baseline statistical approach at distinguishing strong signals from weaker ones. The score is offered as a second opinion to help users assess candidate reliability, but it is not currently used as an automated gate to decide which candidates undergo pixel-level checking.",
-      "question": "What is the machine-learning screening score?"
+      "answer": "Star Vetter uses a machine learning model (histogram gradient boosting) trained on over 3,000 labeled examples to assign a quality score to candidates. This score outperforms the rule-based pipeline and acts as a second opinion on candidate reliability. However, the ML score is not used to gate or filter which candidates proceed through the vetting pipeline - all candidates passing the rule-based gates are checked. The score is available as additional context and nothing more.",
+      "question": "What is the machine learning screening score?"
     },
     {
-      "answer": "The pixel-level check is a fully automated process that examines the spatial location of the eclipse signal within TESS image data. It confirms whether the dip in brightness originates from the target star or from nearby stars, cosmic-ray hits, or other sources of contamination. This check requires no human visual inspection and produces a pass-or-fail result for each candidate.",
-      "question": "How does the pixel-level check work?"
+      "answer": "After passing statistical quality gates and the novelty cross-check against known catalogs, each candidate undergoes an automated pixel-level check. This fully automated procedure analyzes whether the eclipse signal comes from the target star or is contaminated by light from a nearby star. The check does not require human review or manual inspection - it is a computational process built into the pipeline.",
+      "question": "How is each candidate checked?"
     },
     {
-      "answer": "Aliasing occurs when light-curve data is sampled at intervals that can make different true periods look identical. Star Vetter checks for this by comparing the depths of odd-numbered eclipses against even-numbered eclipses. If these depths differ significantly, the true period may be half the measured value. When aliasing is suspected, a note is included on the candidate's page, and the true period remains an open question for further investigation.",
-      "question": "What does it mean if the period looks aliased?"
+      "answer": "When observing brightness dips at regular intervals, it is sometimes ambiguous whether the true period is what it appears to be or an alias of it. Star Vetter checks for period aliases by comparing the depths of odd-numbered eclipses against even-numbered eclipses. In a true eclipsing binary, these depths should follow a predictable pattern. Candidates that show signs of period confusion carry this caveat on their individual pages.",
+      "question": "What if the period looks aliased?"
     },
     {
-      "answer": "Yes. Each confirmed candidate includes links to its light curve and image data from TESS, as well as the measurements derived from the pipeline (orbital period and relative eclipse depths). You can download these data and inspect them independently. However, determining stellar masses or other physical properties would require additional observations, such as radial-velocity spectroscopy, which this project does not perform.",
-      "question": "Can I verify a confirmed candidate myself?"
+      "answer": "Yes. Each confirmed candidate is listed with its TESS sector, target ID, and key orbital properties (period and relative eclipse depths) measured from the light curve. You can retrieve the raw TESS data from the Mikulski Archive for Space Telescopes (MAST), download the light curve, and examine the brightness dips yourself. You can also check whether the candidate appears in the six catalogs that Star Vetter queries (VSX, ASAS-SN, Gaia eclipsing-binary table, Gaia variable classification, TESS EB catalog, and ExoFOP TOI list).",
+      "question": "Can I verify a result myself?"
     },
     {
-      "answer": "The Star Vetter pipeline ends once a candidate is listed here with its vetting results and data. The site does not conduct follow-up observations, submit candidates to official catalogs, or guide future research. What happens next depends on the broader astronomical community. Individual candidates may carry open caveats on their pages; users should review these before drawing conclusions.",
-      "question": "What happens to a candidate after it appears on this site?"
+      "answer": "Being listed on Star Vetter marks the end of the automated pipeline workflow. The candidates are not automatically added to scientific catalogs, submitted for follow-up observation, or pursued by this project beyond this site. What happens next - whether a candidate is studied further, spectroscopically confirmed, or incorporated into research - is entirely up to the broader astronomical community and is outside the scope of this pipeline.",
+      "question": "What happens to a candidate after it is listed here?"
     }
   ],
-  "generated_at": "2026-11-14T22:48:28.700706+00:00",
+  "generated_at": "2026-11-15T06:54:19.912737+00:00",
   "model": "claude-haiku-4-5-20251001",
-  "n_confirmed_at_generation": 326,
-  "narrative": "Star Vetter automatically identifies candidate eclipsing binary stars in data from NASA's TESS satellite and evaluates them through a multi-stage vetting pipeline. The process begins with statistical checks on light-curve data to remove noise and obvious false signals, then cross-references candidates against six established catalogs of known variables to flag novel objects. Candidates that pass these gates undergo an automated pixel-level check to confirm the signal comes from the target star rather than nearby stars or instrumental artifacts. A machine-learning model trained on thousands of labeled examples provides a second opinion on candidate quality, outperforming the baseline statistical approach. The results are presented openly on this site with their data and metrics. This layered approach - statistical rigor, novelty screening, and automated image-level validation - makes the confirmed candidates trustworthy starting points for further scientific investigation, while the transparent vetting steps allow anyone to understand what has and has not been checked."
+  "n_confirmed_at_generation": 331,
+  "narrative": "Star Vetter automatically identifies candidate eclipsing binary stars in data from the TESS satellite and checks them for reliability. Eclipsing binaries are pairs of stars that orbit each other and periodically eclipse each other from our viewpoint, creating telltale dips in brightness. The pipeline starts with light curves from over 22,000 target stars, applies statistical quality gates, cross-checks against six major variable-star catalogs to flag novel candidates, then runs an automated pixel-level check to confirm the signal comes from the target star and not from a nearby contaminant. Of the candidates that reached this final stage, 331 have been confirmed on-target. The results are trustworthy because each candidate survives multiple independent hurdles - statistical rigor, novelty, and automated positional verification - before listing. An additional machine learning model trained on thousands of labeled examples provides a second opinion on candidate quality, outperforming the rule-based pipeline. While candidates carry no guarantee of scientific value beyond passing this automated workflow, the multi-stage vetting process removes most obvious false positives and keeps the focus on real orbital signals."
 }
