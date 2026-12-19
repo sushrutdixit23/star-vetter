@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-15T06:54:21Z",
+  "generated_at": "2026-12-19T13:46:21Z",
   "frame": {
     "list": "Kostov et al. 2025 TESS Ten Thousand Catalog, unvetted list (VizieR J/ApJS/279/50 table 2)",
     "population": 872720,
-    "sampled": 22719,
-    "sampled_fraction": 0.02603240443670364,
+    "sampled": 22869,
+    "sampled_fraction": 0.02620428086900724,
     "design": "Seeded random sample stratified by Tmag; near-equal allocation per fifth of the list, so population figures are re-weighted by stratum share.",
     "strata_inner_edges": [
       13.03,
@@ -18,32 +18,32 @@
     {
       "key": "sampled",
       "label": "Sampled",
-      "count": 22719
+      "count": 22869
     },
     {
       "key": "usable",
       "label": "Usable light curve",
-      "count": 14604
+      "count": 14693
     },
     {
       "key": "reliable",
       "label": "Reliable data (not flagged unreliable)",
-      "count": 13912
+      "count": 13998
     },
     {
       "key": "passed",
       "label": "Passed statistical gates",
-      "count": 3500
+      "count": 3523
     },
     {
       "key": "novel",
       "label": "No catalog match",
-      "count": 3077
+      "count": 3098
     },
     {
       "key": "pixel_checked",
       "label": "Pixel-checked",
-      "count": 3312
+      "count": 3333
     },
     {
       "key": "on_target",
@@ -57,33 +57,33 @@
       "label": "Tmag <= 13.03",
       "population": 175678,
       "weight": 0.20129938582821524,
-      "sampled": 4728,
-      "usable": 4708,
-      "reliable": 4706,
-      "passed_gates": 1115,
-      "novel": 918,
-      "pixel_checked": 1005,
+      "sampled": 4758,
+      "usable": 4738,
+      "reliable": 4736,
+      "passed_gates": 1124,
+      "novel": 926,
+      "pixel_checked": 1013,
       "on_target": 174,
       "usable_rate": {
-        "k": 4708,
-        "n": 4728,
-        "rate": 0.9957698815566836,
-        "lo": 0.9934748859371515,
-        "hi": 0.9972599137677266
+        "k": 4738,
+        "n": 4758,
+        "rate": 0.9957965531736024,
+        "lo": 0.9935159706752871,
+        "hi": 0.9972772005674203
       },
       "passed_per_usable": {
-        "k": 1115,
-        "n": 4708,
-        "rate": 0.23683092608326253,
-        "lo": 0.22490460170421428,
-        "hi": 0.2491863621737731
+        "k": 1124,
+        "n": 4738,
+        "rate": 0.23723089911355003,
+        "lo": 0.22533433886135687,
+        "hi": 0.24955320818298374
       },
       "on_target_per_usable": {
         "k": 174,
-        "n": 4708,
-        "rate": 0.03695836873406967,
-        "lo": 0.03193585418547115,
-        "hi": 0.04273589823907489
+        "n": 4738,
+        "rate": 0.036724356268467706,
+        "lo": 0.0317331588410404,
+        "hi": 0.042466171088539964
       }
     },
     {
@@ -91,33 +91,33 @@
       "label": "Tmag 13.03-13.88",
       "population": 176366,
       "weight": 0.20208772573104775,
-      "sampled": 4589,
-      "usable": 3305,
-      "reliable": 3163,
-      "passed_gates": 728,
-      "novel": 640,
-      "pixel_checked": 689,
+      "sampled": 4620,
+      "usable": 3326,
+      "reliable": 3183,
+      "passed_gates": 733,
+      "novel": 644,
+      "pixel_checked": 693,
       "on_target": 73,
       "usable_rate": {
-        "k": 3305,
-        "n": 4589,
-        "rate": 0.7202004794072783,
-        "lo": 0.7070325203358339,
-        "hi": 0.7330000865141022
+        "k": 3326,
+        "n": 4620,
+        "rate": 0.71991341991342,
+        "lo": 0.7067864885192171,
+        "hi": 0.7326749458898311
       },
       "passed_per_usable": {
-        "k": 728,
-        "n": 3305,
-        "rate": 0.22027231467473524,
-        "lo": 0.20647246255310325,
-        "hi": 0.23472167655045523
+        "k": 733,
+        "n": 3326,
+        "rate": 0.22038484666265784,
+        "lo": 0.20662487424892748,
+        "hi": 0.23478997298380186
       },
       "on_target_per_usable": {
         "k": 73,
-        "n": 3305,
-        "rate": 0.022087745839636914,
-        "lo": 0.0176042720902404,
-        "hi": 0.02768090120783497
+        "n": 3326,
+        "rate": 0.021948286229705353,
+        "lo": 0.017492896633339135,
+        "hi": 0.02750668089358529
       }
     },
     {
@@ -125,33 +125,33 @@
       "label": "Tmag 13.88-14.36",
       "population": 171708,
       "weight": 0.1967503895865799,
-      "sampled": 4415,
-      "usable": 2073,
-      "reliable": 1890,
-      "passed_gates": 532,
-      "novel": 475,
-      "pixel_checked": 515,
+      "sampled": 4444,
+      "usable": 2085,
+      "reliable": 1901,
+      "passed_gates": 535,
+      "novel": 478,
+      "pixel_checked": 518,
       "on_target": 42,
       "usable_rate": {
-        "k": 2073,
-        "n": 4415,
-        "rate": 0.4695356738391846,
-        "lo": 0.4548472690578592,
-        "hi": 0.4842770461041287
+        "k": 2085,
+        "n": 4444,
+        "rate": 0.4691719171917192,
+        "lo": 0.4545323590548428,
+        "hi": 0.4838647257933849
       },
       "passed_per_usable": {
-        "k": 532,
-        "n": 2073,
-        "rate": 0.2566328991799325,
-        "lo": 0.23829295411470847,
-        "hi": 0.27587313897575577
+        "k": 535,
+        "n": 2085,
+        "rate": 0.2565947242206235,
+        "lo": 0.23830725507357414,
+        "hi": 0.27577745648534174
       },
       "on_target_per_usable": {
         "k": 42,
-        "n": 2073,
-        "rate": 0.020260492040520984,
-        "lo": 0.01502385996002314,
-        "hi": 0.027271837916025797
+        "n": 2085,
+        "rate": 0.02014388489208633,
+        "lo": 0.014937196653201222,
+        "hi": 0.02711552042008998
       }
     },
     {
@@ -159,33 +159,33 @@
       "label": "Tmag 14.36-14.72",
       "population": 177561,
       "weight": 0.20345700797506647,
-      "sampled": 4496,
-      "usable": 2279,
-      "reliable": 2090,
-      "passed_gates": 533,
-      "novel": 494,
-      "pixel_checked": 520,
+      "sampled": 4526,
+      "usable": 2288,
+      "reliable": 2099,
+      "passed_gates": 536,
+      "novel": 497,
+      "pixel_checked": 523,
       "on_target": 31,
       "usable_rate": {
-        "k": 2279,
-        "n": 4496,
-        "rate": 0.5068950177935944,
-        "lo": 0.4922815530661379,
-        "hi": 0.5214967101385871
+        "k": 2288,
+        "n": 4526,
+        "rate": 0.5055236411842686,
+        "lo": 0.4909593343650144,
+        "hi": 0.5200785795341506
       },
       "passed_per_usable": {
-        "k": 533,
-        "n": 2279,
-        "rate": 0.23387450636243967,
-        "lo": 0.2169524825293057,
-        "hi": 0.2516921772735571
+        "k": 536,
+        "n": 2288,
+        "rate": 0.23426573426573427,
+        "lo": 0.2173654181960527,
+        "hi": 0.2520568687218393
       },
       "on_target_per_usable": {
         "k": 31,
-        "n": 2279,
-        "rate": 0.013602457218078104,
-        "lo": 0.009599311179261466,
-        "hi": 0.019242577347487792
+        "n": 2288,
+        "rate": 0.013548951048951048,
+        "lo": 0.00956148865071707,
+        "hi": 0.01916713855259516
       }
     },
     {
@@ -193,61 +193,61 @@
       "label": "Tmag > 14.72",
       "population": 171407,
       "weight": 0.19640549087909065,
-      "sampled": 4491,
-      "usable": 2239,
-      "reliable": 2063,
-      "passed_gates": 592,
-      "novel": 550,
-      "pixel_checked": 583,
+      "sampled": 4521,
+      "usable": 2256,
+      "reliable": 2079,
+      "passed_gates": 595,
+      "novel": 553,
+      "pixel_checked": 586,
       "on_target": 11,
       "usable_rate": {
-        "k": 2239,
-        "n": 4491,
-        "rate": 0.49855266087731015,
-        "lo": 0.48393686939191305,
-        "hi": 0.5131709262625225
+        "k": 2256,
+        "n": 4521,
+        "rate": 0.49900464499004643,
+        "lo": 0.48443696596021335,
+        "hi": 0.5135740140748251
       },
       "passed_per_usable": {
-        "k": 592,
-        "n": 2239,
-        "rate": 0.26440375167485486,
-        "lo": 0.24655115257031332,
-        "hi": 0.2830633924870882
+        "k": 595,
+        "n": 2256,
+        "rate": 0.2637411347517731,
+        "lo": 0.24597004913691176,
+        "hi": 0.2823154437189859
       },
       "on_target_per_usable": {
         "k": 11,
-        "n": 2239,
-        "rate": 0.004912907548012505,
-        "lo": 0.0027455207965688113,
-        "hi": 0.008776229338273722
+        "n": 2256,
+        "rate": 0.004875886524822695,
+        "lo": 0.0027248160214807435,
+        "hi": 0.008710260001103807
       }
     }
   ],
   "rates": {
     "usable_per_sampled": {
-      "median": 0.639455996405908,
-      "lo": 0.6336933712141143,
-      "hi": 0.6450503449867068
+      "median": 0.639142869597793,
+      "lo": 0.6333983318937024,
+      "hi": 0.6447149581617602
     },
     "passed_gates_per_sampled": {
-      "median": 0.15329941893888493,
-      "lo": 0.1487886930032101,
-      "hi": 0.15801567694347637
+      "median": 0.15329545044486292,
+      "lo": 0.14880286137423457,
+      "hi": 0.1579966887274379
     },
     "on_target_per_sampled": {
-      "median": 0.014467891106891059,
-      "lo": 0.012955192305789244,
-      "hi": 0.01606183007293954
+      "median": 0.014374445443694064,
+      "lo": 0.012871324611280061,
+      "hi": 0.0159584007036901
     },
     "passed_gates_per_usable": {
-      "median": 0.23975410966223729,
-      "lo": 0.23239725622560958,
-      "hi": 0.24738622972654448
+      "median": 0.23986606491448115,
+      "lo": 0.23253391879575722,
+      "hi": 0.24747574092728009
     },
     "on_target_per_usable": {
-      "median": 0.022624106492136885,
-      "lo": 0.02025973547962724,
-      "hi": 0.025138027010957773
+      "median": 0.022488983378866664,
+      "lo": 0.020139231959696535,
+      "hi": 0.024986918028460835
     }
   },
   "recall": {
@@ -316,9 +316,9 @@
   "provisional_correction": {
     "label": "Provisional recall-corrected on-target rate per usable star",
     "value": {
-      "median": 0.10535995852836608,
-      "lo": 0.06487016906298682,
-      "hi": 0.19819380970457798
+      "median": 0.10472809498024535,
+      "lo": 0.06448353127131638,
+      "hi": 0.1970091946601043
     },
     "assumption": "The unvetted stars are as easy for this pipeline to recover as the vetted benchmark stars. Probably optimistic (unvetted signals are weaker), so this is likely a LOWER bound on the true eclipsing-binary fraction. Injected-binary recovery (recovery.json) is a second, independent estimate of recall.",
     "with_injection_recall": {
@@ -330,9 +330,9 @@
         "hi": 0.33728612564195265
       },
       "value": {
-        "median": 0.07945456828302397,
-        "lo": 0.06499814504227659,
-        "hi": 0.0984480937347974
+        "median": 0.078981722120045,
+        "lo": 0.06460694583922574,
+        "hi": 0.09786027080154423
       },
       "consistent_with_benchmark": true,
       "note": "Recall of injected binaries the search range can reach, in host stars that fail the gates unaided (noisier than typical, which pushes recall down) and with eclipses added after flattening (which pushes it up), so its direction of bias is unknown; the benchmark recall uses real eclipses but only 47 stars."
@@ -346,9 +346,9 @@
         "hi": 0.5787214292809472
       },
       "value": {
-        "median": 0.0433409174393448,
-        "lo": 0.037242391029600724,
-        "hi": 0.050612138057163976
+        "median": 0.04308093962120953,
+        "lo": 0.037018833209248835,
+        "hi": 0.05030891776327411
       },
       "note": "Same injections into host stars whose own best BLS signal is weak (the quietest quarter of the stars that fail the gates). This is the most favourable host mix, so it bounds the recall, and the corrected rate, from the other side."
     }
@@ -356,80 +356,80 @@
   "periods": [
     {
       "bin": "<1 d",
-      "passed": 595,
+      "passed": 601,
       "on_target": 42,
       "share_of_passed": {
-        "k": 595,
-        "n": 3500,
-        "rate": 0.17,
-        "lo": 0.15791885661170316,
-        "hi": 0.18280473858842475
+        "k": 601,
+        "n": 3523,
+        "rate": 0.1705932443939824,
+        "lo": 0.15853262157593,
+        "hi": 0.18337145121553178
       }
     },
     {
       "bin": "1-2 d",
-      "passed": 856,
+      "passed": 861,
       "on_target": 73,
       "share_of_passed": {
-        "k": 856,
-        "n": 3500,
-        "rate": 0.24457142857142858,
-        "lo": 0.23061640318326662,
-        "hi": 0.2590865354391701
+        "k": 861,
+        "n": 3523,
+        "rate": 0.24439398240136248,
+        "lo": 0.23048731152187324,
+        "hi": 0.25885746878722743
       }
     },
     {
       "bin": "2-5 d",
-      "passed": 1038,
+      "passed": 1044,
       "on_target": 107,
       "share_of_passed": {
-        "k": 1038,
-        "n": 3500,
-        "rate": 0.2965714285714286,
-        "lo": 0.2816693764117426,
-        "hi": 0.3119195411488558
+        "k": 1044,
+        "n": 3523,
+        "rate": 0.2963383479988646,
+        "lo": 0.28148792940990697,
+        "hi": 0.3116324258058395
       }
     },
     {
       "bin": "5-10 d",
-      "passed": 527,
+      "passed": 530,
       "on_target": 60,
       "share_of_passed": {
-        "k": 527,
-        "n": 3500,
-        "rate": 0.15057142857142858,
-        "lo": 0.13910672595019147,
-        "hi": 0.16280232766864522
+        "k": 530,
+        "n": 3523,
+        "rate": 0.15043996593812092,
+        "lo": 0.13901587774389357,
+        "hi": 0.16262554030236687
       }
     },
     {
       "bin": "10-20 d",
-      "passed": 323,
+      "passed": 325,
       "on_target": 30,
       "share_of_passed": {
-        "k": 323,
-        "n": 3500,
-        "rate": 0.09228571428571429,
-        "lo": 0.08313893767849782,
-        "hi": 0.10232649119646532
+        "k": 325,
+        "n": 3523,
+        "rate": 0.09225092250922509,
+        "lo": 0.08313428429106731,
+        "hi": 0.10225580667397782
       }
     },
     {
       "bin": ">20 d",
-      "passed": 161,
+      "passed": 162,
       "on_target": 19,
       "share_of_passed": {
-        "k": 161,
-        "n": 3500,
-        "rate": 0.046,
-        "lo": 0.03954359209940737,
-        "hi": 0.053451899478950314
+        "k": 162,
+        "n": 3523,
+        "rate": 0.04598353675844451,
+        "lo": 0.03954790249944873,
+        "hi": 0.05340820644492281
       }
     }
   ],
   "notes": [
-    "Sampling frame is the 22719 stars in f2c_manifest.csv; rates are conditional on the pipeline, not on truth.",
-    "Stars with no usable light curve (8115 of 22719 sampled) are counted in 'usable_per_sampled' and excluded from the per-usable rates.",
+    "Sampling frame is the 22869 stars in f2c_manifest.csv; rates are conditional on the pipeline, not on truth.",
+    "Stars with no usable light curve (8176 of 22869 sampled) are counted in 'usable_per_sampled' and excluded from the per-usable rates.",
     "12 star(s) in the novelty file are not in the sampling frame (earlier hand-run batches) and are excluded here.",
     "Pixel checking was run only on stars with no catalog match, so 'on_target' cannot be computed for catalogued stars; the on-target rate is a lower bound for that reason too.",
     "All 331 on-target stars are entries in the Kostov et al. 2025 unvetted list: this is an independent vetting of that list, not a discovery of new detections."

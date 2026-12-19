@@ -3511,3 +3511,26 @@ TIC,bls_period,bls_depth,bls_snr,n_eclipses_observed,gap_edge_suspect,verdict,ex
 86449452,2.008232454628613,0.0083307766010512,91.80900927521444,108.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
 96585296,9.843591600771765,0.0041639247970302,32.261305398042964,3.0,True,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
 98209542,0.7418671200552577,0.1178354839166784,322.2903987949757,30.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+141017436,1.8024635450019888,0.0567043329816147,190.1598231507834,14.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+219519178,0.7959332157951577,0.0035076476064789,260.8519499903942,51.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+295597246,9.543453334707094,0.0555679415042679,52.36041152240142,3.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+312755937,1.2862690741906082,0.1387020682463998,594.5003818605826,68.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+333930648,1.5007019419116894,0.0176416388283283,44.81663203562012,15.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+338393582,0.8499275768018503,0.0060508915990258,29.2627356957963,26.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+340145587,8.486520852348352,0.028820963263962,72.11363169958138,3.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+340913261,17.840242172326384,0.1149758644290034,221.5488120925581,5.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+342659701,1.4729453067151803,0.1859530708870595,290.2633015197192,89.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+355687188,0.8549357429971557,0.0551274921974935,3938.7214993853113,135.0,False,KNOWN_OTHER_TYPE,False,True,EZ Tuc,HADS(B),0.122071,True,True,J000116.23-603656.2,VAR,--,False,,True,DSCT|GDOR|SXPHE,0.8913298,False,,,False,,,,,vsx,disagrees(ratio=7.0036)
+366756652,3.84787210244653,0.0112575718365773,80.06933097085688,6.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+378676482,0.8664277897558683,0.0346042038949228,233.95332841551476,27.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+395137607,1.2286243939419292,0.0164456416749724,141.7717065077399,25.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+405571798,2.9590871187575583,0.0137413921806815,30.44900081203676,40.0,False,KNOWN_TOI,True,False,,,,False,True,,,,False,,False,,,False,,,True,4953.01,PC,PC,2.9590176,toi,agrees_1x
+412887392,3.4942674380637078,0.2136174534089826,663.418389454329,68.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+42743856,3.091126928611212,0.0150207560198715,99.95056798583587,8.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+446598266,0.9434029827518142,0.0538844854595578,56.55159204286437,50.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+447521807,3.723007763023414,0.0067373293521637,178.05326431647512,13.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+450693032,2.644411814893596,0.0110475100988926,38.86337072579489,10.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+459978825,36.24570783706849,0.167272586691633,246.60018394402024,20.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+86446820,0.6957606973825958,0.0379575943362115,1127.5102446054732,288.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+93193995,13.135052182074906,0.0226866066770951,79.30276133083619,3.0,True,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period
+98223172,8.226177124830246,0.0407363581488205,436.6959614759905,3.0,False,NOVEL,False,False,,,,False,True,,,,False,,False,,,False,,,False,,,,,,no_catalog_period

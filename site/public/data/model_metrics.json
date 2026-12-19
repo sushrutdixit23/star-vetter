@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-11-15T06:50:59.427313+00:00",
-  "trained_at": "2026-11-15T06:50:58.862851+00:00",
-  "n_training_samples": 3324,
+  "generated_at": "2026-12-19T13:41:59.205331+00:00",
+  "trained_at": "2026-12-19T13:41:58.686325+00:00",
+  "n_training_samples": 3345,
   "n_training_positive": 331,
-  "n_training_negative": 2993,
+  "n_training_negative": 3014,
   "n_cv_folds": 5,
   "baseline": {
     "description": "current pipeline behavior: every candidate that passes statistical vetting and novelty cross-match goes to the pixel check",
     "recall": 1.0,
-    "precision": 0.0996
+    "precision": 0.099
   },
   "models": {
     "logistic_regression": {
-      "precision_mean": 0.2057,
-      "precision_std": 0.0155,
-      "recall_mean": 0.6253,
-      "recall_std": 0.0622,
-      "roc_auc_mean": 0.7484,
-      "roc_auc_std": 0.0283,
-      "average_precision_mean": 0.2478,
-      "average_precision_std": 0.0261
+      "precision_mean": 0.2062,
+      "precision_std": 0.0105,
+      "recall_mean": 0.6285,
+      "recall_std": 0.0414,
+      "roc_auc_mean": 0.7474,
+      "roc_auc_std": 0.0211,
+      "average_precision_mean": 0.2425,
+      "average_precision_std": 0.0192
     },
     "hist_gradient_boosting": {
-      "precision_mean": 0.609,
-      "precision_std": 0.2192,
-      "recall_mean": 0.1208,
-      "recall_std": 0.0269,
-      "roc_auc_mean": 0.816,
-      "roc_auc_std": 0.045,
-      "average_precision_mean": 0.3612,
-      "average_precision_std": 0.0775
+      "precision_mean": 0.5121,
+      "precision_std": 0.1165,
+      "recall_mean": 0.1118,
+      "recall_std": 0.0328,
+      "roc_auc_mean": 0.8132,
+      "roc_auc_std": 0.0232,
+      "average_precision_mean": 0.3421,
+      "average_precision_std": 0.036
     }
   },
   "chosen_model": "hist_gradient_boosting",
@@ -38,86 +38,86 @@
     {
       "target_recall": 0.95,
       "threshold": 0.02,
-      "recall": 0.952,
-      "fraction_screened_out": 0.307
+      "recall": 0.961,
+      "fraction_screened_out": 0.318
     },
     {
       "target_recall": 0.9,
       "threshold": 0.04,
-      "recall": 0.903,
-      "fraction_screened_out": 0.483
+      "recall": 0.912,
+      "fraction_screened_out": 0.494
     },
     {
       "target_recall": 0.8,
       "threshold": 0.07,
-      "recall": 0.837,
-      "fraction_screened_out": 0.618
+      "recall": 0.819,
+      "fraction_screened_out": 0.627
     }
   ],
   "feature_importance": [
     {
       "feature": "Tmag",
-      "importance_mean": 0.1121
+      "importance_mean": 0.1164
     },
     {
       "feature": "robust_sigma",
-      "importance_mean": 0.0484
-    },
-    {
-      "feature": "bls_duration",
-      "importance_mean": 0.0435
+      "importance_mean": 0.0462
     },
     {
       "feature": "depth_ratio",
-      "importance_mean": 0.0399
+      "importance_mean": 0.0364
     },
     {
-      "feature": "n_points",
-      "importance_mean": 0.0141
-    },
-    {
-      "feature": "n_eclipses_observed",
-      "importance_mean": 0.0123
+      "feature": "bls_duration",
+      "importance_mean": 0.0359
     },
     {
       "feature": "depth_odd",
-      "importance_mean": 0.012
+      "importance_mean": 0.016
     },
     {
-      "feature": "secondary_sigma",
-      "importance_mean": 0.011
-    },
-    {
-      "feature": "odd_even_z",
-      "importance_mean": 0.0107
-    },
-    {
-      "feature": "depth_even",
-      "importance_mean": 0.0104
+      "feature": "n_points",
+      "importance_mean": 0.0157
     },
     {
       "feature": "author_used",
+      "importance_mean": 0.0129
+    },
+    {
+      "feature": "n_eclipses_observed",
+      "importance_mean": 0.0125
+    },
+    {
+      "feature": "depth_even",
+      "importance_mean": 0.0124
+    },
+    {
+      "feature": "robust_depth",
+      "importance_mean": 0.0121
+    },
+    {
+      "feature": "secondary_sigma",
+      "importance_mean": 0.0107
+    },
+    {
+      "feature": "odd_even_z",
       "importance_mean": 0.0096
     },
     {
       "feature": "bls_period",
-      "importance_mean": 0.0085
-    },
-    {
-      "feature": "bls_depth",
-      "importance_mean": 0.008
-    },
-    {
-      "feature": "robust_depth",
-      "importance_mean": 0.0077
-    },
-    {
-      "feature": "bls_snr",
-      "importance_mean": 0.0067
+      "importance_mean": 0.0083
     },
     {
       "feature": "secondary_phase",
-      "importance_mean": 0.0064
+      "importance_mean": 0.0069
+    },
+    {
+      "feature": "bls_snr",
+      "importance_mean": 0.0068
+    },
+    {
+      "feature": "bls_depth",
+      "importance_mean": 0.0062
     },
     {
       "feature": "n_sectors",
@@ -128,7 +128,7 @@
       "importance_mean": 0.0
     }
   ],
-  "total_scored_this_run": 3086,
-  "pending_pixel_check": 18,
+  "total_scored_this_run": 3107,
+  "pending_pixel_check": 21,
   "note": "Precision and recall come from cross-validation (out-of-fold predictions), not from scoring the model's own training data. beats_baseline means the model's ROC AUC is meaningfully above 0.5 (random guessing) - it does not mean the model is currently used to skip any pixel check. See screening_value for the recall/skip-rate trade-off at different thresholds."
 }

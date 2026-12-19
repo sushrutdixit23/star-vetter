@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T06:54:22Z",
+  "generated_at": "2026-12-19T13:46:22Z",
   "method": {
     "relation": "1/P_TESS = |1/(f*P_ATLAS) + s*j/0.99727|",
     "multipliers": [
@@ -24,22 +24,22 @@
     "tolerance_basis": "1 / 620-day ATLAS DR1 median baseline (Heinze et al. 2018)",
     "chance_rate_basis": "ATLAS period of each star against the TESS period of every other candidate"
   },
-  "tested": 39,
+  "tested": 41,
   "atlas_class_of_tested": {
-    "dubious": 37,
+    "dubious": 39,
     "CBF": 1,
     "IRR": 1
   },
   "explained": {
-    "k": 8,
-    "n": 39,
+    "k": 9,
+    "n": 41,
     "harmonic_only": 2,
-    "with_sidereal": 6
+    "with_sidereal": 7
   },
   "chance": {
-    "pair_rate": 0.08158508158508158,
-    "expected_explained": 3.1818181818181817,
-    "p_value_at_least_observed": 0.012184293726197996
+    "pair_rate": 0.08159645232815965,
+    "expected_explained": 3.3454545454545457,
+    "p_value_at_least_observed": 0.005069244872322736
   },
   "already_matching_ratio_1_half_2": 9,
   "stars": [
@@ -144,6 +144,21 @@
       "ratio_atlas_over_tess": 1.2248290094760257,
       "explained": false,
       "explanation": null
+    },
+    {
+      "tic": 172409724,
+      "atlas_class": "dubious",
+      "atlas_period": 0.842962,
+      "tess_period": 2.7317354383906647,
+      "ratio_atlas_over_tess": 0.3085811269105219,
+      "explained": true,
+      "explanation": {
+        "multiplier": 0.5,
+        "sidereal_order": 2.0,
+        "sign": -1,
+        "kind": "sidereal",
+        "freq_error": 0.0010435834000624422
+      }
     },
     {
       "tic": 176348607,
@@ -331,6 +346,15 @@
       "atlas_period": 2.717867,
       "tess_period": 1.0169484195423164,
       "ratio_atlas_over_tess": 2.672571143011552,
+      "explained": false,
+      "explanation": null
+    },
+    {
+      "tic": 349074066,
+      "atlas_class": "dubious",
+      "atlas_period": 0.458359,
+      "tess_period": 0.8500247085157344,
+      "ratio_atlas_over_tess": 0.5392302075552143,
       "explained": false,
       "explanation": null
     },
